@@ -20,14 +20,42 @@ Misevex Player plays music stored on your computer. Add music folders from the a
 
 This repository distributes the Windows installer and documentation. Application source code is not included.
 
-## Your music, on your computer
+## Screenshots
+
+Actual screenshots of Misevex Player 1.0.0. Music titles and artwork come from the local library shown in the app.
+
+### Home and playback
+
+![Misevex Player home with album artwork, playback controls and audio visualization](assets/screenshots/home.png)
+
+### Music library
+
+![Local music library with search and playback controls](assets/screenshots/library.png)
+
+### Equalizer
+
+![Nine-band equalizer with frequency controls and presets](assets/screenshots/equalizer.png)
+
+### Playlists
+
+![Playlist workspace with the New playlist control and compact player](assets/screenshots/playlists.png)
+
+## Features
 
 | Feature | What you get |
 | --- | --- |
-| Music folders | Add your local collection with **Add music folder**. |
-| Open from Windows | Open audio files through the **Open with** menu. |
-| Offline playback | Play music stored on your computer without an internet connection. |
-| Windows setup | Install the x64 application and optionally create a desktop shortcut. |
+| Local music library | Add multiple music folders, refresh the library and search local tracks. |
+| Home screen | Browse recently added music, recently played tracks and a Continue listening card showing the saved playback position. |
+| Playback controls | Play/pause, previous/next track, seeking, volume, shuffle and repeat. |
+| Album artwork | View available cover art alongside the current track and library entries. |
+| Audio visualization | A live waveform-style visualization during playback. |
+| Playlists | Create playlists and organize songs from your local library; search within playlist songs. |
+| Nine-band equalizer | Adjust 62 Hz–16 kHz bands, switch the equalizer on/off and move nearby sliders together. |
+| Sound presets | Custom, Flat, Bass boost, Treble boost, Vocal and Rock. |
+| Audio output | Open the speaker/headphone output chooser from the player. |
+| Live lyrics | View synchronized lyrics where available, use Find lyrics or load a lyrics file. The observed lyrics provider is LRCLIB. |
+| Offline playback | Play music stored on your computer without an internet connection. Online lyrics lookup requires internet access; availability depends on the track/provider. |
+| Windows integration | Open audio files through the Windows **Open with** menu; optionally create a desktop shortcut during setup. |
 
 See the [changelog](CHANGELOG.md) for version information.
 
