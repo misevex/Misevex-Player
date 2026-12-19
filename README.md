@@ -22,23 +22,23 @@ This repository distributes the Windows installer and documentation. Application
 
 ## Screenshots
 
-Actual screenshots of Misevex Player 1.0.0. Music titles and artwork come from the local library shown in the app.
+Actual screenshots of Misevex Player 1.0.0 in its initial state: empty library, no playback history and default equalizer settings. Captured directly from the app without a mouse pointer.
 
 ### Home and playback
 
-![Misevex Player home with album artwork, playback controls and audio visualization](assets/screenshots/home.png)
+![Misevex Player initial home screen with an empty library](assets/screenshots/home.png?v=initial)
 
 ### Music library
 
-![Local music library with search and playback controls](assets/screenshots/library.png)
+![Empty local music library in the initial app state](assets/screenshots/library.png?v=initial)
 
 ### Equalizer
 
-![Nine-band equalizer with frequency controls and presets](assets/screenshots/equalizer.png)
+![Default nine-band equalizer with all bands at zero](assets/screenshots/equalizer.png?v=initial)
 
 ### Playlists
 
-![Playlist workspace with the New playlist control and compact player](assets/screenshots/playlists.png)
+![Empty playlist workspace and idle player](assets/screenshots/playlists.png?v=initial)
 
 ## Features
 
