@@ -1,0 +1,16 @@
+# Local OS and editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.log
+*.tmp
+.env
+.env.*
+
+# Duplicate archive; the original is preserved locally.
+/Misevex Player Setup.rar
+
+# Installers are distributed as GitHub Release assets.
+*.exe
